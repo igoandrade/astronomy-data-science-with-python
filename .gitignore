@@ -1,0 +1,97 @@
+
+# ==============================
+# Ambientes virtuais
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Jupyter Notebook / JupyterLab
+# ==============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.jupyter/
+
+# ==============================
+# IDEs e editores
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# Sistema operacional
+# ==============================
+.DS_Store
+Thumbs.db
+.directory
+
+# ==============================
+# Dados astronômicos
+# ==============================
+# Arquivos FITS
+*.fits
+*.fit
+*.fts
+*.fits.gz
+*.fit.gz
+
+# Imagens e dados gerados
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Arquivos temporários e intermediários
+*.tmp
+*.bak
+*.log
+*.cache
+
+# ==============================
+# Resultados e processamento
+# ==============================
+output/
+outputs/
+results/
+processed/
+reduced/
+frames/
+
+# ==============================
+# Dados locais
+# ==============================
+data/
+datasets/
+raw_data/
+
+# ==============================
+# Configurações locais
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Arquivos de sistema e execução
+# ==============================
+*.pid
+*.seed
